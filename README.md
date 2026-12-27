@@ -1,89 +1,91 @@
 # 🛡️ PhishGuard AI
 
-تطبيق ويب بيعرض رسائل بريدك ويفحصها لاكتشاف محاولات التصيّد (Phishing)، ويصنّف كل رسالة، وبيشتغل محلياً على جهازك مع إمكانية الربط بحساب Gmail.
+A web app that displays your emails, scans them for phishing attempts and categorizes each message. It runs locally on your machine and can connect to your Gmail account.
 
-![صندوق الوارد في PhishGuard AI](docs/inbox.png)
+![PhishGuard AI inbox](docs/inbox.png)
 
-## 📑 المحتويات
-- [المميزات](#-المميزات)
-- [التشغيل](#-التشغيل)
-- [ربط Gmail](#-ربط-gmail)
-- [هيكل المشروع](#-هيكل-المشروع)
-- [الموديلات](#-الموديلات)
-- [الأمان والخصوصية](#-الأمان-والخصوصية)
-- [حل المشاكل](#-حل-المشاكل)
+## 📑 Contents
+- [Features](#-features)
+- [Getting Started](#-getting-started)
+- [Connecting Gmail](#-connecting-gmail)
+- [Project Structure](#-project-structure)
+- [Models](#-models)
+- [Security and Privacy](#-security-and-privacy)
+- [Troubleshooting](#-troubleshooting)
 
-## ✨ المميزات
-- **فحص الرسائل:** كل رسالة عليها علامة `Safe` أو `Phishing`، والرسائل المشبوهة متميزة بالأحمر.
-- **تصنيف تلقائي:** زي `Social Media` و`Forum`، و`Unknown` للرسائل غير المصنفة.
-- **ملخص سريع:** عدد الرسائل الآمنة ومحاولات التصيّد.
-- **فلترة وبحث:** تبويبات All / Safe / Phishing، وبحث بالمرسل أو العنوان أو المحتوى، وفلتر بالتصنيف.
-- **دعم العربي والإنجليزي** في عرض الرسائل.
+## ✨ Features
+- **Phishing detection:** every email is marked `Safe` or `Phishing`, and suspicious ones are highlighted in red.
+- **Automatic categorization:** for example `Social Media` and `Forum`, with `Unknown` for uncategorized emails.
+- **Quick summary:** counts of safe emails and blocked phishing attempts.
+- **Search and filters:** All / Safe / Phishing tabs, search by sender, subject or content, and a category filter.
+- **Arabic and English** emails are both displayed.
 
-### أقسام الواجهة
-القائمة الجانبية فيها زر **Compose Email** والأقسام دي:
+### Interface
+The sidebar has a **Compose Email** button and these sections:
 
 `Dashboard` · `Inbox` · `Sent Emails` · `Threat Center` · `AI Models` · `Settings`
 
-## 🚀 التشغيل
+## 🚀 Getting Started
 
-### المتطلبات
-- Python 3 و `pip`
-- متصفح
-- حساب Google ومشروع على Google Cloud (اختياري، لربط Gmail)
+### Requirements
+- Python 3 and `pip`
+- A web browser
+- A Google account and a Google Cloud project (optional, for Gmail)
 
-### الخطوات
-من داخل فولدر المشروع:
+### Installation
+From the project folder:
 
 ```bash
-# 1) اعمل بيئة افتراضية (مستحسن)
+# 1) Create a virtual environment (recommended)
 python -m venv venv
 
-# 2) فعّلها
+# 2) Activate it
 venv\Scripts\activate        # Windows
 source venv/bin/activate     # Linux / macOS
 
-# 3) ثبّت المكتبات
+# 3) Install the dependencies
 pip install -r requirements.txt
 
-# 4) شغّل البرنامج
+# 4) Run the app
 python app.py
 ```
 
-بعدها افتح: <http://127.0.0.1:5000>
+Then open <http://127.0.0.1:5000>
 
-## 📧 ربط Gmail
-البرنامج بيحاول يقرا من Gmail الأول، ولو منفعش بيقرا من `emails.json`.
+## 📧 Connecting Gmail
+The app tries to read from Gmail first. If that fails, it reads from `emails.json`.
 
-1. من [Google Cloud Console](https://console.cloud.google.com/) اختار المشروع الخاص بملف `API GMAIL.json`.
-2. فعّل **Gmail API**.
-3. في شاشة **OAuth consent** ضيف إيميلك في **Test users**.
-4. شغّل `python app.py` ووافق على الصلاحيات في المتصفح.
+1. In [Google Cloud Console](https://console.cloud.google.com/), select the project that `API GMAIL.json` belongs to.
+2. Enable the **Gmail API**.
+3. On the **OAuth consent** screen, add your email under **Test users**.
+4. Run `python app.py` and grant access in the browser.
 
-الموافقة بتتطلب أول مرة، وبعدها بيتحفظ `token.json`.
+You only need to approve the first time. The token is then saved to `token.json`.
 
-> ⚠️ لو المشروع في وضع **Testing**، Google بتلغي التوكن كل 7 أيام وهيطلب الموافقة تاني.
+> ⚠️ While the project is in **Testing** mode, Google revokes the token every 7 days and you will need to approve again.
 
-## 📁 هيكل المشروع
+## 📁 Project Structure
 ```text
 .
-├── app.py              # نقطة تشغيل التطبيق
-├── requirements.txt    # المكتبات المطلوبة
-├── static/             # ملفات الواجهة
-├── models/             # الموديلات وكود التنبؤ
-├── docs/               # صور التوثيق
-├── emails.json         # رسائل بديلة لو Gmail مش متاح
-├── API GMAIL.json      # بيانات OAuth (سرّي)
-└── token.json          # بيتولد بعد الموافقة (سرّي)
+├── app.py              # Application entry point
+├── gmail_source.py     # Gmail integration
+├── html_text.py        # HTML-to-text handling
+├── requirements.txt    # Dependencies
+├── static/             # Frontend files
+├── models/             # Models and prediction code
+├── docs/               # Documentation images
+├── emails.json         # Fallback emails when Gmail is unavailable
+├── API GMAIL.json      # OAuth credentials (secret)
+└── token.json          # Created after approval (secret)
 ```
 
-## 🤖 الموديلات
-موديلات الفحص والتصنيف موجودة في `models/`، وكود التحميل والتنبؤ شغال من خلال الدالة `predict(subject, body)`.
+## 🤖 Models
+The detection and categorization models live in `models/` and are called through `predict(subject, body)`.
 
-لو حبيت تغيّر الموديل، حافظ على اسم الدالة ومدخلاتها وشكل الناتج اللي بترجعه.
+To swap in a different model, keep the same function name, parameters and return format.
 
-## 🔒 الأمان والخصوصية
-ماترفعش ملفات الأسرار أو رسائلك على GitHub. ضيف دول في `.gitignore`:
+## 🔒 Security and Privacy
+Never push secrets or personal emails to GitHub. Add these to `.gitignore`:
 
 ```gitignore
 API GMAIL.json
@@ -93,12 +95,12 @@ venv/
 __pycache__/
 ```
 
-لو ملف سرّي اترفع قبل كده، مسحه لوحده مش كفاية: غيّر الـ Client Secret من Google Cloud.
+If a secret was already pushed, deleting the file is not enough: reset the Client Secret in Google Cloud.
 
-## 🛠️ حل المشاكل
-| المشكلة | الحل |
+## 🛠️ Troubleshooting
+| Problem | Solution |
 |---|---|
-| الرسائل جاية من `emails.json` مش من Gmail | اتأكد إن `API GMAIL.json` موجود، وإن Gmail API متفعّل |
-| Google رافض تسجيل الدخول | ضيف إيميلك في **Test users** |
-| التوكن انتهى | امسح `token.json` وشغّل البرنامج تاني |
-| `ModuleNotFoundError` | فعّل البيئة الافتراضية ونفّذ `pip install -r requirements.txt` |
+| Emails come from `emails.json` instead of Gmail | Check that `API GMAIL.json` exists and the Gmail API is enabled |
+| Google blocks the sign-in | Add your email under **Test users** |
+| Token expired | Delete `token.json` and run the app again |
+| `ModuleNotFoundError` | Activate the virtual environment and run `pip install -r requirements.txt` |
