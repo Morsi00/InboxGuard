@@ -1,0 +1,142 @@
+<!-- SideNavBar -->
+<!-- Main Content Shell -->
+
+<!-- TopNavBar -->
+<header class="sticky top-0 z-20 docked full-width h-16 bg-surface-container-lowest border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-6 h-16">
+<div class="flex items-center gap-3">
+<button aria-label="Open navigation" class="lg:hidden p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-title-md text-title-md font-semibold text-on-surface tracking-tight">Compose Email</h1>
+</div>
+<div class="flex items-center gap-4">
+<!-- Search Bar on Right -->
+<div class="hidden sm:flex items-center relative w-64 md:w-72">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant pointer-events-none">search</span>
+<input class="w-full pl-10 pr-4 py-1.5 rounded-lg bg-surface border border-outline-variant font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" placeholder="Search emails, threats, users..." type="search"/>
+</div>
+<!-- Notifications -->
+<button aria-label="Notifications" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface active:scale-[0.98] transition-all duration-150" type="button">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary-container"></span>
+</button>
+<!-- Profile Avatar -->
+<img class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-alt="A clean, professional corporate headshot portrait of a cybersecurity analyst in smart casual attire, set against a soft, bright minimalist light-gray office background with natural daylight. The color palette features neutral tones with subtle indigo accents, conveying trust, clarity, and modern SaaS professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx-YSg6HOUnRC66VXjYsNFSCxrG8_OvDAwJBYegh1D3DlpmcmkeJDzuONBGTK2VbeWIROo8l0WoHl65ixID4mXls0VWbSDUMdQbOjAMzjwoEuNrVTD7hqauSskXx4jDcV7nnryldXlCwvVDz92NNeNlmxt6rPf_cUgSEsq6CkqRdRKkOqz9iu_dcnQFL6nEn43bJ5x5Tq2PjLuUgzgQ-9vWJcOzCBoFrh7QVOA8XkE"/>
+</div>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="flex-1 p-4 sm:p-6 lg:p-8 max-w-5xl w-full mx-auto">
+<!-- Page Header -->
+<div class="mb-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">New Message</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Draft and send a secure internal or external communication.</p>
+</div>
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary-fixed/50 text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined" style="font-size: 16px; font-variation-settings: 'FILL' 1;">verified_user</span>
+<span>TLS Encrypted Channel</span>
+</div>
+</div>
+<!-- Compose Email Card -->
+<form class="bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm overflow-hidden" id="composeForm">
+<div class="p-6 space-y-5">
+<!-- From Field -->
+<div class="grid grid-cols-1 sm:grid-cols-12 sm:items-center gap-2 sm:gap-4 pb-4 border-b border-outline-variant/60">
+<label class="sm:col-span-2 font-label-lg text-label-lg text-on-surface-variant" for="fromField">From</label>
+<div class="sm:col-span-10 flex items-center justify-between gap-3 px-3.5 py-2 rounded-lg bg-surface border border-outline-variant/70">
+<div class="flex items-center gap-2.5 min-w-0">
+<span class="w-2 h-2 rounded-full bg-primary-container shrink-0"></span>
+<input class="w-full bg-transparent border-none p-0 font-body-md text-body-md text-on-surface focus:ring-0 cursor-default" id="fromField" readonly="" type="email" value="alex.mercer@phishguard.internal"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-2 py-0.5 rounded">Verified</span>
+</div>
+</div>
+<!-- To Field (Chip Input + Selector) -->
+<div class="grid grid-cols-1 sm:grid-cols-12 sm:items-start gap-2 sm:gap-4 pb-4 border-b border-outline-variant/60">
+<label class="sm:col-span-2 sm:pt-2 font-label-lg text-label-lg text-on-surface-variant" for="toInput">To</label>
+<div class="sm:col-span-10">
+<div class="flex flex-wrap items-center gap-2 p-2 rounded-lg bg-surface-container-lowest border border-outline-variant focus-within:ring-2 focus-within:ring-primary-container focus-within:border-primary-container transition-all" id="recipientContainer">
+<input class="flex-1 min-w-[200px] border-none bg-transparent p-1 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-0" id="toInput" list="platformUsers" placeholder="Select or type registered user email..." type="text"/>
+<datalist id="platformUsers">
+<option value="elena.rostova@phishguard.internal">Elena Rostova — Threat Analyst</option>
+<option value="marcus.vance@phishguard.internal">Marcus Vance — CISO</option>
+<option value="priya.nair@phishguard.internal">Priya Nair — ML Engineer</option>
+<option value="soc-alerts@phishguard.internal">SOC Alerts Distribution</option>
+</datalist>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Press Enter to add a registered platform user.</p>
+</div>
+</div>
+<!-- Subject Field -->
+<div class="grid grid-cols-1 sm:grid-cols-12 sm:items-center gap-2 sm:gap-4 pb-4 border-b border-outline-variant/60">
+<label class="sm:col-span-2 font-label-lg text-label-lg text-on-surface-variant" for="subjectInput">Subject</label>
+<div class="sm:col-span-10">
+<input class="w-full px-3.5 py-2 rounded-lg bg-surface-container-lowest border border-outline-variant font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" id="subjectInput" placeholder="Enter a clear, descriptive subject..." type="text"/>
+</div>
+</div>
+<!-- Message Body + Minimal Formatting Toolbar -->
+<div class="space-y-2">
+<label class="block font-label-lg text-label-lg text-on-surface-variant" for="messageBody">Message Body</label>
+<div class="rounded-lg border border-outline-variant bg-surface-container-lowest overflow-hidden focus-within:ring-2 focus-within:ring-primary-container focus-within:border-primary-container transition-all">
+<!-- Minimal Formatting Toolbar -->
+<div class="flex flex-wrap items-center justify-between gap-2 px-3 py-2 bg-surface border-b border-outline-variant/70">
+<div class="flex items-center gap-1">
+<button class="format-btn p-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-format="bold" title="Bold" type="button">
+<span class="material-symbols-outlined">format_bold</span>
+</button>
+<button class="format-btn p-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-format="italic" title="Italic" type="button">
+<span class="material-symbols-outlined">format_italic</span>
+</button>
+<button class="format-btn p-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-format="underline" title="Underline" type="button">
+<span class="material-symbols-outlined">format_underlined</span>
+</button>
+<span class="w-px h-4 bg-outline-variant mx-1"></span>
+<button class="format-btn p-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-format="list" title="Bulleted List" type="button">
+<span class="material-symbols-outlined">format_list_bulleted</span>
+</button>
+<button class="format-btn p-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-format="link" title="Insert Link" type="button">
+<span class="material-symbols-outlined">link</span>
+</button>
+</div>
+<button class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label-md text-label-md transition-colors" type="button">
+<span class="material-symbols-outlined" style="font-size: 18px;">attach_file</span>
+<span>Attach</span>
+</button>
+</div>
+<!-- Textarea -->
+<textarea class="w-full p-4 border-none bg-transparent font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-0 resize-y" id="messageBody" placeholder="Write your message here..." rows="10"></textarea>
+</div>
+</div>
+<!-- Subtle Info Notice -->
+<div class="flex items-start gap-3 p-3.5 rounded-lg bg-surface-container-low border border-outline-variant/60">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<span class="font-semibold text-on-surface">Automated AI Inspection:</span> Sent emails are automatically scanned by PhishGuard AI models upon delivery to verify link safety, attachment integrity, and sender authenticity.
+            </p>
+</div>
+</div>
+<!-- Footer Action Bar -->
+<div class="px-6 py-4 bg-surface border-t border-outline-variant flex flex-wrap items-center justify-between gap-3">
+<button class="px-4 py-2 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface active:scale-[0.98] transition-all duration-150" id="cancelBtn" type="button">
+            Cancel
+          </button>
+<div class="flex items-center gap-3">
+<button class="px-4 py-2 rounded-lg bg-surface-container-lowest border border-outline-variant font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low active:scale-[0.98] transition-all duration-150" id="saveDraftBtn" type="button">
+              Save Draft
+            </button>
+<button class="inline-flex items-center gap-2 px-5 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg font-semibold shadow-sm hover:bg-primary active:scale-[0.98] transition-all duration-150" id="sendEmailBtn" type="submit">
+<span class="material-symbols-outlined" style="font-size: 18px;">send</span>
+<span>Send Email</span>
+</button>
+</div>
+</div>
+</form>
+</main>
+
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-lg bg-inverse-surface text-inverse-on-surface font-body-md text-body-md shadow-lg" id="toast">
+<span class="material-symbols-outlined text-inverse-primary">check_circle</span>
+<span id="toastMessage">Action completed.</span>
+</div>

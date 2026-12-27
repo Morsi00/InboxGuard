@@ -1,0 +1,183 @@
+<!-- Left Persistent SideNavBar -->
+<!-- Main Shell -->
+
+<!-- TopNavBar -->
+<header class="sticky top-0 z-20 h-16 bg-surface-container-lowest border-b border-outline-variant/60">
+<div class="flex justify-between items-center w-full px-6 h-16">
+<div class="flex items-center gap-3">
+<button aria-label="Open menu" class="lg:hidden p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="text-title-md font-title-md font-semibold text-on-surface lg:hidden">PhishGuard AI</span>
+<div class="hidden lg:flex items-center gap-2 text-body-md font-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-primary">verified_user</span>
+<span>Models Online &amp; Ready</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<!-- Search Bar on Right -->
+<div class="relative hidden sm:block w-64">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+<input class="w-full pl-9 pr-3 py-1.5 bg-surface-container-lowest border border-outline-variant/70 rounded-lg text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container" placeholder="Search models or metrics..." type="text"/>
+</div>
+<!-- Notifications -->
+<button aria-label="Notifications" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all duration-150" type="button">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary-container"></span>
+</button>
+<!-- User Profile Avatar -->
+<img class="w-8 h-8 rounded-full object-cover border border-outline-variant/60" data-alt="A clean, modern corporate headshot portrait of a cybersecurity operations analyst in smart casual attire against a soft neutral light-gray studio background, natural balanced lighting, crisp SaaS profile avatar aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeRmHLRLkc-ZU0UuCcEJaiCnPM2bAria4772__yoUUmX-APlMUT2oyV3p-6NGj7LnEvovidvK7D5RUvtIcYcmakGJw4pToUieoIwk18X8wb1l1WqMszsGA07yEQLITWblqJ8C2tUJhjryVg5WBgEj3zfWi_OMUg0940vJQL9Klu4siFMD5PvzehQm4nbV62h1OLgcPYDxP9c-7oN9VXUIgV7Mx5Dp-o1minkoNXocw"/>
+</div>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="flex-1 p-6 max-w-7xl w-full mx-auto">
+<!-- Page Header -->
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+<div>
+<h1 class="text-headline-md font-headline-md text-on-surface">AI Models</h1>
+<p class="text-body-md font-body-md text-on-surface-variant mt-1">
+            Inspect active classification models, training corpus metadata, and evaluation benchmarks.
+          </p>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant/60 text-label-md font-label-md text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+            2 Active Models
+          </span>
+</div>
+</div>
+<!-- Two-Column Model Showcase -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Card 1: Model 01 -->
+<article class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-6 shadow-sm flex flex-col justify-between">
+<div>
+<!-- Card Header -->
+<div class="flex items-start justify-between gap-4 pb-4 border-b border-outline-variant/40">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed/50 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">security</span>
+</div>
+<div>
+<span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">Model 01</span>
+<h2 class="text-title-lg font-title-lg text-on-surface mt-0.5">Email Security Classification Model</h2>
+<div class="text-body-sm font-body-sm text-on-surface-variant mt-1 break-all">models/safety_model.joblib</div>
+</div>
+</div>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container/70 text-on-secondary-fixed text-label-sm font-label-sm shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+                Active / Online
+              </span>
+</div>
+<!-- Purpose -->
+<div class="mt-4">
+<div class="text-label-md font-label-md text-on-surface-variant">Purpose</div>
+<p class="text-body-md font-body-md text-on-surface mt-1">
+                Detect whether an email is Safe or Phishing.
+              </p>
+</div>
+<!-- Metadata Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+<div class="p-3.5 rounded-lg bg-surface-container-low/70 border border-outline-variant/40">
+<div class="text-label-sm font-label-sm text-on-surface-variant">Model Type / Algorithm</div>
+<div class="text-body-md font-body-md font-medium text-on-surface mt-1">TF-IDF (word + char n-grams) + Linear SVM</div>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container-low/70 border border-outline-variant/40">
+<div class="text-label-sm font-label-sm text-on-surface-variant">Training Dataset</div>
+<div class="text-body-md font-body-md font-medium text-on-surface mt-1">17,521 unique emails (Safe / Phishing)</div>
+</div>
+</div>
+<!-- Evaluation Metrics Grid -->
+<div class="mt-6">
+<div class="flex items-center justify-between mb-3">
+<span class="text-label-md font-label-md text-on-surface-variant">Evaluation Metrics</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Test set: 2,629 emails (phishing class)</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+<div class="p-3 rounded-lg bg-surface border border-outline-variant/50 text-center">
+<div class="text-label-sm font-label-sm text-on-surface-variant">Accuracy</div>
+<div class="text-title-md font-title-md text-on-surface mt-1">98.4%</div>
+</div>
+<div class="p-3 rounded-lg bg-surface border border-outline-variant/50 text-center">
+<div class="text-label-sm font-label-sm text-on-surface-variant">Precision</div>
+<div class="text-title-md font-title-md text-on-surface mt-1">98.0%</div>
+</div>
+<div class="p-3 rounded-lg bg-surface border border-outline-variant/50 text-center">
+<div class="text-label-sm font-label-sm text-on-surface-variant">Recall</div>
+<div class="text-title-md font-title-md text-on-surface mt-1">97.7%</div>
+</div>
+<div class="p-3 rounded-lg bg-surface border border-outline-variant/50 text-center">
+<div class="text-label-sm font-label-sm text-on-surface-variant">F1-score</div>
+<div class="text-title-md font-title-md text-on-surface mt-1">97.8%</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 2: Model 02 -->
+<article class="bg-surface-container-lowest border border-outline-variant/60 rounded-xl p-6 shadow-sm flex flex-col justify-between">
+<div>
+<!-- Card Header -->
+<div class="flex items-start justify-between gap-4 pb-4 border-b border-outline-variant/40">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed/50 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">psychology</span>
+</div>
+<div>
+<span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">Model 02</span>
+<h2 class="text-title-lg font-title-lg text-on-surface mt-0.5">Email Category Classification Model</h2>
+<div class="text-body-sm font-body-sm text-on-surface-variant mt-1 break-all">models/category_model.joblib</div>
+</div>
+</div>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container/70 text-on-secondary-fixed text-label-sm font-label-sm shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+                Active / Online
+              </span>
+</div>
+<!-- Purpose -->
+<div class="mt-4">
+<div class="text-label-md font-label-md text-on-surface-variant">Purpose</div>
+<p class="text-body-md font-body-md text-on-surface mt-1">
+                Identify the category of an email based on its content.
+              </p>
+</div>
+<!-- Metadata Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+<div class="p-3.5 rounded-lg bg-surface-container-low/70 border border-outline-variant/40">
+<div class="text-label-sm font-label-sm text-on-surface-variant">Model Type / Algorithm</div>
+<div class="text-body-md font-body-md font-medium text-on-surface mt-1">TF-IDF (word + char n-grams) + Linear SVM</div>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container-low/70 border border-outline-variant/40">
+<div class="text-label-sm font-label-sm text-on-surface-variant">Training Dataset</div>
+<div class="text-body-md font-body-md font-medium text-on-surface mt-1">7,173 unique emails, 5 categories (template-generated)</div>
+</div>
+</div>
+<!-- Evaluation Metrics Grid -->
+<div class="mt-6">
+<div class="flex items-center justify-between mb-3">
+<span class="text-label-md font-label-md text-on-surface-variant">Evaluation Metrics</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Test set: 1,076 emails (macro avg)</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+<div class="p-3 rounded-lg bg-surface border border-outline-variant/50 text-center">
+<div class="text-label-sm font-label-sm text-on-surface-variant">Accuracy</div>
+<div class="text-title-md font-title-md text-on-surface mt-1">99.0%</div>
+</div>
+<div class="p-3 rounded-lg bg-surface border border-outline-variant/50 text-center">
+<div class="text-label-sm font-label-sm text-on-surface-variant">Precision</div>
+<div class="text-title-md font-title-md text-on-surface mt-1">98.9%</div>
+</div>
+<div class="p-3 rounded-lg bg-surface border border-outline-variant/50 text-center">
+<div class="text-label-sm font-label-sm text-on-surface-variant">Recall</div>
+<div class="text-title-md font-title-md text-on-surface mt-1">99.0%</div>
+</div>
+<div class="p-3 rounded-lg bg-surface border border-outline-variant/50 text-center">
+<div class="text-label-sm font-label-sm text-on-surface-variant">F1-score</div>
+<div class="text-title-md font-title-md text-on-surface mt-1">99.0%</div>
+</div>
+</div>
+</div>
+</div>
+</article>
+</section>
+</main>

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "7594f5f2",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "marcus.vance@phishguard.internal"
+    ],
+    "subject": "SAa",
+    "body": "Hi all, a new reply was posted in the discussion thread you follow on the community forum. A member answered your question about Python installation. View the topic and join the conversation with other members.",
+    "date": "Dec 26, 2026, 09:59 PM",
+    "status": "safe",
+    "category": "Forum",
+    "time_ms": 35.44,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "9b6fc303",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "marcus.vance@phishguard.internal"
+    ],
+    "subject": "نتنمكتك",
+    "body": "Your verification code is 482913. If you did not request it, click http://stop-code.example.com and enter your password now!",
+    "date": "Dec 26, 2026, 09:43 PM",
+    "status": "phishing",
+    "category": "Verify Code",
+    "time_ms": 28.14,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "c60a19d8",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "marcus.vance@phishguard.internal"
+    ],
+    "subject": "نتنمكتك",
+    "body": "Your monthly statement is ready. Unusual payment detected, confirm your card details at http://billing.example.com now!",
+    "date": "Dec 26, 2026, 09:42 PM",
+    "status": "phishing",
+    "category": "Updates",
+    "time_ms": 33.85,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "313612aa",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "elena.rostova@phishguard.internal"
+    ],
+    "subject": "سس",
+    "body": "You have a new follower! Omar started following you and commented on your latest video. Verify your account now! http://check.example.com",
+    "date": "Dec 26, 2026, 09:41 PM",
+    "status": "phishing",
+    "category": "Social Media",
+    "time_ms": 30.72,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "ff1cc8a9",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "marcus.vance@phishguard.internal"
+    ],
+    "subject": "نتنمكتك",
+    "body": "Your forum membership is suspended. Join the discussion again by confirming your password at http://forum.example.com now!",
+    "date": "Dec 26, 2026, 09:41 PM",
+    "status": "phishing",
+    "category": "Forum",
+    "time_ms": 26.1,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "560edcc4",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "elena.rostova@phishguard.internal"
+    ],
+    "subject": "SAa",
+    "body": "Weekend sale! Get 90% off all brands. Shop now and enter your credit card details at http://mega-deal.example.com today!",
+    "date": "Dec 26, 2026, 09:41 PM",
+    "status": "phishing",
+    "category": "Promotions",
+    "time_ms": 29.97,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "5097ebc3",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "soc-alerts@phishguard.internal"
+    ],
+    "subject": "Test",
+    "body": "Your account has been suspended. Click http://secure-login.example.com to verify your password now or lose access!",
+    "date": "Dec 26, 2026, 09:38 PM",
+    "status": "phishing",
+    "category": "Unknown",
+    "time_ms": 26.96,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "87b977ab",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "soc-alerts@phishguard.internal"
+    ],
+    "subject": "ahmed",
+    "body": "Microsoft Windows [Version 10.0.19045.6466]\n(c) Microsoft Corporation. All rights reserved.\n\nD:\\_class 4\\NLP\\phishguard_v3\\phishguard>C:\\Users\\3D\\AppData\\Local\\Programs\\Python\\Python314\\python.exe \"d:\\_class 4\\NLP\\phishguard_v3\\phishguard\\app.py\"\n  File \"d:\\_class 4\\NLP\\phishguard_v3\\phishguard\\app.py\", line 86\n    cleaned = clean_safety_text(text)\n                                     ^\nIndentationError: unindent does not match any outer indentation level\n\nD:\\_class 4\\NLP\\phishguard_v3\\phishguard>C:\\Users\\3D\\AppData\\Local\\Programs\\Python\\Python314\\python.exe \"d:\\_class 4\\NLP\\phishguard_v3\\phishguard\\app.py\"\nC:\\Users\\3D\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\sklearn\\base.py:463: InconsistentVersionWarning: Trying to unpickle estimator TfidfTransformer from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations\n  warnings.warn(\nC:\\Users\\3D\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\sklearn\\base.py:463: InconsistentVersionWarning: Trying to unpickle estimator TfidfVectorizer from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations\n  warnings.warn(\nC:\\Users\\3D\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\sklearn\\base.py:463: InconsistentVersionWarning: Trying to unpickle estimator FeatureUnion from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations\n  warnings.warn(\nC:\\Users\\3D\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\sklearn\\base.py:463: InconsistentVersionWarning: Trying to unpickle estimator LinearSVC from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations\n  warnings.warn(\nC:\\Users\\3D\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\sklearn\\base.py:463: InconsistentVersionWarning: Trying to unpickle estimator Pipeline from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations\n  warnings.warn(\n✅ Category model loaded: category_model.joblib\n✅ Safety model loaded: safety_model.joblib\nPhishGuard v3 (HTML view) - D:\\_class 4\\NLP\\phishguard_v3\\phishguard\n✅ Loaded 3 emails from Gmail.\n * Serving Flask app 'app'\n * Debug mode: on\nWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.\n * Running on http://127.0.0.1:5000\nPress CTRL+C to quit\n127.0.0.1 - - [26/Dec/2026 21:16:52] \"GET /api/stream HTTP/1.1\" 200 -\n127.0.0.1 - - [26/Dec/2026 21:16:52] \"GET /api/emails HTTP/1.1\" 200 -\n[2026-12-26 21:16:54,969] ERROR in app: Category prediction failed\nTraceback (most recent call last):\n  File \"d:\\_class 4\\NLP\\phishguard_v3\\phishguard\\app.py\", line 128, in predict_category\n    probs = MODEL.predict_proba([text])[0]\n            ^^^^^^^^^^^^^^^^^^^\nAttributeError: 'dict' object has no attribute 'predict_proba'\n[2026-12-26 21:16:54,971] ERROR in app: Category prediction failed\nTraceback (most recent call last):\n  File \"d:\\_class 4\\NLP\\phishguard_v3\\phishguard\\app.py\", line 128, in predict_category\n    probs = MODEL.predict_proba([text])[0]\n            ^^^^^^^^^^^^^^^^^^^\nAttributeError: 'dict' object has no attribute 'predict_proba'\n[2026-12-26 21:16:54,997] ERROR in app: Category prediction failed\nTraceback (most recent call last):\n  File \"d:\\_class 4\\NLP\\phishguard_v3\\phishguard\\app.py\", line 128, in predict_category\n    probs = MODEL.predict_proba([text])[0]\n            ^^^^^^^^^^^^^^^^^^^\nAttributeError: 'dict' object has no attribute 'predict_proba'",
+    "date": "Dec 26, 2026, 09:29 PM",
+    "status": "Safe",
+    "category": "Unknown",
+    "time_ms": 143.69,
+    "safety_model": "safety_model.joblib",
+    "category_model": "category_model.joblib"
+  },
+  {
+    "id": "9ef3c2f6",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "elena.rostova@phishguard.internal"
+    ],
+    "subject": "سسس",
+    "body": "import re\nfrom functools import lru_cache\nimport nltk\nfor pkg in [\"stopwords\", \"wordnet\", \"omw-1.4\", \"averaged_perceptron_tagger\", \"averaged_perceptron_tagger_eng\"]:\n    nltk.download(pkg, quiet=True)\nfrom nltk import pos_tag\nfrom nltk.corpus import stopwords\nfrom nltk.stem import WordNetLemmatizer\n\n# Words such as \"your\" and \"now\" are kept: they matter in phishing messages\nSTOP_WORDS = set(stopwords.words(\"english\")) - {\"you\", \"your\", \"not\", \"no\", \"now\"}\nlemmatize = lru_cache(maxsize=200000)(WordNetLemmatizer().lemmatize)\n\ndef preprocess(text):\n    text = text[:20000].lower()\n    text = re.sub(r\"<[^<>]{0,500}>\", \" \", text)                                # HTML\n    text = re.sub(r\"(https?\\s?:\\s?/\\s?/|www\\s?\\.)\\s?\\S+\", \" urltoken \", text)   # links, also \"http : / /\"\n    text = re.sub(r\"\\S+@\\S+\", \" emailtoken \", text)\n    text = re.sub(r\"\\d+\", \" numtoken \", text)\n    text = text.replace(\"!\", \" exclamationtoken \").replace(\"$\", \" moneytoken \")\n    tokens = re.findall(r\"[a-z]{2,30}\", text)                                   # tokenization\n    return \" \".join(\n        lemmatize(word, {\"J\": \"a\", \"V\": \"v\", \"R\": \"r\"}.get(tag[0], \"n\"))\n        for word, tag in pos_tag(tokens) if word not in STOP_WORDS)\n\nfor part in (train_df, validation_df, test_df):\n    part[\"clean_text\"] = part[\"text\"].apply(preprocess)\n\nprint(\"BEFORE:\\n\", train_df[\"text\"].iloc[0][:400])\nprint(\"\\nAFTER:\\n\", train_df[\"clean_text\"].iloc[0][:400])",
+    "date": "Dec 26, 2026, 02:46 PM",
+    "status": "safe",
+    "category": "Unknown",
+    "time_ms": 59.94,
+    "safety_model": "Dummy-Safety-Model",
+    "category_model": "Dummy-Category-Model"
+  },
+  {
+    "id": "627d64ca",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "elena.rostova@phishguard.internal"
+    ],
+    "subject": "SAa",
+    "body": "Hi all, a new reply was posted in the discussion thread you follow on the community forum. A member answered your question about Python installation. View the topic and join the conversation with other members.",
+    "date": "Dec 26, 2026, 02:02 PM",
+    "status": "safe",
+    "category": "Forum",
+    "time_ms": 18.01,
+    "safety_model": "Dummy-Safety-Model",
+    "category_model": "Dummy-Category-Model"
+  },
+  {
+    "id": "e02fdcd1",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "elena.rostova@phishguard.internal"
+    ],
+    "subject": "SAa",
+    "body": "\"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",\n        \"It is Youssef's birthday today. Write on his wall.\",",
+    "date": "Dec 25, 2026, 10:29 PM",
+    "status": "safe",
+    "category": "Social Media",
+    "time_ms": 7.46,
+    "safety_model": "Dummy-Safety-Model",
+    "category_model": "Dummy-Category-Model"
+  },
+  {
+    "id": "f2df7466",
+    "sender": "alex.mercer@phishguard.internal",
+    "to": [
+      "marcus.vance@phishguard.internal"
+    ],
+    "subject": "Ahmed",
+    "body": "\"It is Youssef's birthday today. Write on his wall.\",",
+    "date": "Dec 25, 2026, 10:23 PM",
+    "status": "safe",
+    "category": "Social Media",
+    "time_ms": 3.42,
+    "safety_model": "Dummy-Safety-Model",
+    "category_model": "Dummy-Category-Model"
+  }
+]

@@ -1,0 +1,171 @@
+<!-- Persistent Left Sidebar (SideNavBar) -->
+<!-- Main Wrapper -->
+
+<!-- Top Utility Bar (TopNavBar) -->
+<header class="sticky top-0 z-20 h-16 bg-surface-container-lowest border-b border-outline-variant flex justify-between items-center w-full px-6">
+<div class="flex items-center gap-3">
+<!-- Mobile Menu Button -->
+<button aria-label="Open navigation" class="lg:hidden p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-body-md font-body-md">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="/">Inbox</a>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface font-semibold">Email Details</span>
+</nav>
+</div>
+<!-- Right Utility Cluster -->
+<div class="flex items-center gap-4">
+<!-- Search Bar on Right -->
+<div class="relative hidden sm:block w-64">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]" data-icon="search">search</span>
+<input class="w-full pl-9 pr-3 py-1.5 bg-surface-container-lowest border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container" placeholder="Search emails, senders, threats..." type="text"/>
+</div>
+<!-- Notifications -->
+<button aria-label="Notifications" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all duration-150 active:scale-[0.98]" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="notifications">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span>
+</button>
+<!-- Profile Avatar -->
+<img class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-alt="A clean, modern corporate portrait of a female cybersecurity analyst in her early thirties with short dark hair, wearing a minimalist navy blazer against a soft bright neutral office background, high-key natural lighting, crisp SaaS aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChVx6Q1mmwRNZS98qq89-F4q9v9tPERlWeznnCHt9L0ut5uO2efaksmozWAgQaNHAEvrnStYfmNWZkxWOiBdCR8iDe6Ad_EfDhanlpH2dUCI_lV0QqWOnCvgxE08jbVZjFCbJq0xZquZjBwruqNsRBeOImMGjY55UrOAkB0npd47Fc64edaesikaBkMEy0qRxQ6-L8XZY0MwEqW5d3zHutbf7f22XSHgHbx8fKKT2w"/>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="flex-1 p-4 md:p-6 max-w-7xl w-full mx-auto flex flex-col gap-6">
+<!-- Prominent Red Phishing Warning Banner -->
+<section aria-label="Phishing Alert" class="bg-error-container border border-error/30 rounded-xl p-4 md:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4" style="display:none">
+<div class="flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-lg bg-error text-on-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]" data-icon="warning" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-2">
+<h1 class="text-title-md font-title-md text-on-error-container font-bold">Phishing Attempt Detected</h1>
+<span class="px-2 py-0.5 rounded-full bg-error text-on-error text-label-sm font-label-sm">High Risk</span>
+</div>
+<p class="text-body-md font-body-md text-on-error-container">
+              This email was flagged as a phishing attempt by PhishGuard AI. Do not click any links, download attachments, or reply to the sender.
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-2.5 shrink-0">
+<button class="px-3.5 py-2 rounded-lg bg-surface-container-lowest border border-error/30 text-error font-label-lg text-label-lg hover:bg-surface-container-low transition-colors" type="button">
+            Block Sender
+          </button>
+<button class="px-3.5 py-2 rounded-lg bg-error text-on-error font-label-lg text-label-lg hover:opacity-90 transition-opacity" type="button">
+            Quarantine Email
+          </button>
+</div>
+</section>
+<!-- Two-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Left/Main Column: Section A - Email Information -->
+<section aria-label="Email Information" class="lg:col-span-8 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<!-- Section Header -->
+<div class="px-6 py-4 border-b border-outline-variant flex items-center justify-between bg-surface-container-low/40">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]" data-icon="mail">mail</span>
+<h2 class="text-title-md font-title-md text-on-surface">Email Information</h2>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">...</span>
+</div>
+<!-- Email Metadata -->
+<div class="p-6 border-b border-outline-variant flex flex-col gap-4">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">
+              ...
+            </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-body-md font-body-md">
+<div class="flex flex-col gap-0.5">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Sender</span>
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-semibold text-on-surface">...</span>
+<span class="text-error bg-error-container/60 px-2 py-0.5 rounded text-body-sm font-body-sm">...</span>
+</div>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Recipient</span>
+<span class="text-on-surface">...</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Received Date</span>
+<span class="text-on-surface">...</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Authentication</span>
+<span class="text-error font-medium">...</span>
+</div>
+</div>
+</div>
+<!-- Full Realistic Email Content -->
+<div class="p-6 flex flex-col gap-4 text-body-md font-body-md text-on-surface leading-relaxed"></div>
+</section>
+<!-- Right Column: AI Analysis Panel -->
+<aside aria-label="AI Analysis Panel" class="lg:col-span-4 flex flex-col gap-5">
+<!-- Card 1: Security Analysis – Model 01 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="text-label-md font-label-md text-on-surface-variant">Security Analysis – Model 01</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span>
+<span>Completed</span>
+</span>
+</div>
+<div class="p-4 rounded-lg bg-error-container/50 border border-error/20 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-on-error-container">Prediction Result</span>
+<span class="text-headline-md font-headline-md text-error font-bold tracking-tight">...</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-error text-on-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]" data-icon="gpp_bad" style="font-variation-settings: 'FILL' 1;">gpp_bad</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1 border-t border-outline-variant text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Model Name</span>
+<span class="font-medium text-on-surface">...</span>
+</div>
+</div>
+<!-- Card 2: Content Classification – Model 02 -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="text-label-md font-label-md text-on-surface-variant">Content Classification – Model 02</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[14px]" data-icon="check_circle">check_circle</span>
+<span>Completed</span>
+</span>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]" data-icon="lock">lock</span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Predicted Category</span>
+<span class="text-title-md font-title-md text-on-surface">...</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1 border-t border-outline-variant text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Model Name</span>
+<span class="font-medium text-on-surface">...</span>
+</div>
+</div>
+<!-- Card 3: Additional Information -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-5 flex flex-col gap-4">
+<span class="text-label-md font-label-md text-on-surface-variant">Additional Information</span>
+<div class="flex flex-col gap-3 text-body-md font-body-md">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">Analysis Status</span>
+<span class="font-semibold text-on-surface" id="analysis-status-text">Completed</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">Model Execution Time</span>
+<span class="font-semibold text-on-surface" id="execution-time-text">...</span>
+</div>
+</div>
+<button class="w-full mt-1 flex items-center justify-center gap-2 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg py-2.5 px-4 rounded-lg transition-all duration-150 active:scale-[0.98]" id="rerun-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="refresh" id="rerun-icon">refresh</span>
+<span id="rerun-label">Run Analysis Again</span>
+</button>
+</div>
+</aside>
+</div>
+</main>

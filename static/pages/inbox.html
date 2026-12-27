@@ -1,0 +1,114 @@
+<!-- Persistent Left Sidebar (SideNavBar) -->
+<!-- Main Layout Wrapper -->
+
+<!-- Top Utility Bar (TopNavBar) -->
+<header class="sticky top-0 z-20 h-16 bg-surface-container-lowest border-b border-outline-variant flex justify-between items-center w-full px-6">
+<div class="flex items-center gap-3">
+<!-- Mobile Menu Button -->
+<button aria-label="Open menu" class="lg:hidden p-2 -ml-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="flex items-center gap-2 lg:hidden">
+<div class="w-7 h-7 rounded-lg bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[16px]">shield</span>
+</div>
+<span class="text-title-md font-title-md font-semibold text-on-surface">PhishGuard AI</span>
+</div>
+<!-- Live AI Protection Status Pill -->
+<div class="hidden sm:flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-low border border-outline-variant/60">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="text-label-md font-label-md text-on-surface-variant">AI Engine v4.2 Active • Real-time Inspection</span>
+</div>
+</div>
+<!-- Right Utility Actions -->
+<div class="flex items-center gap-3">
+<!-- Global Search Bar -->
+<div class="relative hidden md:block w-64">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+<input class="w-full pl-9 pr-3 py-1.5 bg-surface border border-outline-variant rounded-lg text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" placeholder="Search threats, senders..." type="text"/>
+</div>
+<!-- Notifications -->
+<button aria-label="Notifications" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all duration-150 active:scale-[0.98]" type="button">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span>
+</button>
+<!-- Profile Avatar -->
+<button class="flex items-center gap-2 p-1 rounded-full hover:bg-surface-container-low transition-colors" type="button">
+<img class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-alt="A professional corporate headshot of a female cybersecurity analyst in her early thirties with dark hair tied back, wearing a navy blazer over a crisp white shirt. Soft, clean studio lighting against a neutral light gray background, matching a modern, minimalist light-mode SaaS aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfyksXmQAiemZnUjDNz-7OQzHhca6muLlQ5ZbqLOIx_gpCzlPTQRBKJV3n3NWEGpU_TrRt4Ovl-hpTKMXuy5eKhdkUZkhrJByG0scLlssh_9joop9K81jhvEDyo_SD3teJXMKyUFV5sDyOTt6gZTATVJXhm1Nwr2dmpsbUclfBY2nlUS-1v6bK8izwsLcxUqqxPLDuJQZ5DejNQHEY4pw-JJZz4gopP1W-ACXDgJxP"/>
+</button>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="flex-1 p-6 max-w-[1440px] w-full mx-auto flex flex-col gap-6">
+<!-- Inbox Header & Controls -->
+<div class="flex flex-col gap-4">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<h1 class="text-headline-lg font-headline-lg text-on-surface">Inbox</h1>
+<p class="text-body-md font-body-md text-on-surface-variant mt-0.5">AI-verified messages with real-time phishing &amp; anomaly detection.</p>
+</div>
+<!-- Quick Summary Pills -->
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest border border-outline-variant text-label-md font-label-md text-on-surface">
+<span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+<span>0 Safe</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-error-container/40 border border-error/20 text-label-md font-label-md text-error">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span>0 Phishing Blocked</span>
+</div>
+</div>
+</div>
+<!-- Filter Bar: Search, Status Tabs, Category Dropdown -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-3 flex flex-col lg:flex-row lg:items-center justify-between gap-3 shadow-sm">
+<!-- Filter Tabs (All, Safe, Phishing) -->
+<div aria-label="Security status filter" class="flex items-center gap-1 bg-surface p-1 rounded-lg border border-outline-variant/60 w-fit" role="tablist">
+<button class="filter-tab px-3.5 py-1.5 rounded-md text-label-lg font-label-lg bg-surface-container-lowest text-primary font-semibold shadow-sm transition-all" data-filter="all" type="button">
+              All <span class="ml-1 text-label-sm text-on-surface-variant">(0)</span>
+</button>
+<button class="filter-tab px-3.5 py-1.5 rounded-md text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-all" data-filter="safe" type="button">
+              Safe <span class="ml-1 text-label-sm text-on-surface-variant">(0)</span>
+</button>
+<button class="filter-tab px-3.5 py-1.5 rounded-md text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-all" data-filter="phishing" type="button">
+              Phishing <span class="ml-1 text-label-sm text-error">(0)</span>
+</button>
+</div>
+<!-- Search Input & Category Dropdown -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 flex-1 lg:max-w-xl justify-end">
+<div class="relative flex-1">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+<input class="w-full pl-9 pr-3 py-2 bg-surface border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" id="emailSearch" placeholder="Search emails by sender, subject, or content..." type="text"/>
+</div>
+<div class="relative">
+<select aria-label="Filter by AI category" class="w-full sm:w-48 pl-3 pr-8 py-2 bg-surface border border-outline-variant rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all cursor-pointer" id="categoryFilter">
+<option value="all">All Categories</option>
+<option value="Forum">Forum</option>
+<option value="Promotions">Promotions</option>
+<option value="Social Media">Social Media</option>
+<option value="Updates">Updates</option>
+<option value="Verify Code">Verify Code</option>
+<option value="Unknown">Unknown</option>
+</select>
+</div>
+</div>
+</div>
+</div>
+<!-- Modern PhishGuard AI Email List -->
+<section aria-label="Inbox messages" class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm">
+<!-- List Header -->
+<div class="hidden md:grid grid-cols-12 gap-4 px-5 py-3 bg-surface border-b border-outline-variant text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">
+<div class="col-span-3">Sender</div>
+<div class="col-span-5">Subject &amp; Preview</div>
+<div class="col-span-2">AI Category</div>
+<div class="col-span-2 text-right">Security &amp; Time</div>
+</div>
+<!-- Email Rows Container -->
+<div class="divide-y divide-outline-variant" id="emailList"></div>
+<!-- Empty State (Hidden by default) -->
+<div class="hidden py-16 px-6 text-center flex-col items-center justify-center gap-2" id="emptyState">
+<span class="material-symbols-outlined text-[40px] text-on-surface-variant/50">mark_email_read</span>
+<p class="text-title-md font-title-md text-on-surface">No matching emails</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Try adjusting your search query, status tab, or category filter.</p>
+</div>
+</section>
+</main>
